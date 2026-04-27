@@ -1,0 +1,8 @@
+---
+- name: Prueba de configuracion
+  hosts: localhost
+  tasks:
+    - name: Crear un archivo de prueba
+      copy:
+        content: "Hola desde Ansible y GitHub"
+        dest: /tmp/evidencia.txt
